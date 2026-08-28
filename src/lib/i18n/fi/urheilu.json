@@ -21,6 +21,7 @@
     "aside": {
       "title": "Seuran kotisivun ominaisuuksia",
       "items": [
+        "Google for Nonprofits",
         "Hakukone- ja mobiilioptimoitu kotisivu monella kielellä",
         "Pelien, ottelutuloksien ja tilastojen automaattinen päivitys",
         "Tulevat pelit ja tilastot etusivulle ja Ottelut-sivulle",
@@ -52,7 +53,7 @@
         "image": "sport-logo-fcktp"
       },
       {
-        "title": "URHO",
+        "title": "URHO Edustuskiekko",
         "link": "https://urhoedustuskiekko.fi/",
         "image": "sport-logo-urho"
       },
@@ -67,7 +68,7 @@
         "image": "sport-logo-pkku"
       },
       {
-        "title": "Suomen Hockeyliitto / Finnish hockey association",
+        "title": "Suomen Hockeyliitto",
         "link": "https://hockeyliitto.com/",
         "image": "sport-logo-finnish-hockey-association"
       }

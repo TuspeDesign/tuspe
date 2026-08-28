@@ -10,7 +10,7 @@
   "language": "en",
   "waves": {
     "title": "Feel free to contact us",
-    "content": "<p><strong>Tuspe Design Ltd</strong><br>27170 Eurajoki<br>3129423-2</p><p><strong>Sales</strong><br>Timo Anttila<br>moro@tuspe.com<br>+358 45 311 1786</p>",
+    "content": "<p><strong>Tuspe Design Ltd</strong><br>27170 Eurajoki<br>3129423-2</p><p>moro@tuspe.com<br>+358 45 311 1786</p>",
     "form": {
       "email": "Email",
       "error": "Something went wrong, please try again shortly.",

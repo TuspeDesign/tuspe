@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -rn \"\\\\$:\" /home/timo/Git/tuspe/src/ --include=\"*.svelte\" -l)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5181/ -o /dev/null -w \"home: %{http_code}\\\\n\")",
+      "Bash(pkill -f \"vite dev --port 5181\")",
+      "Bash(npx svelte-check *)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": [
+        "/home/timo"
+      ],
+      "allowRead": [
+        "/home/timo/Git/tuspe",
+        "/home/timo/.nvm",
+        "/home/timo/.local/share/pnpm",
+        "/home/timo/.gitconfig"
+      ]
+    }
+  }
+}

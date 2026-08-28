@@ -10,7 +10,7 @@
   "language": "fi",
   "waves": {
     "title": "Ota rohkeasti yhteyttä",
-    "content": "<p><strong>Tuspe Design Oy</strong><br>27170 Eurajoki<br>3129423-2</p><p><strong>Myynti</strong><br>Timo Anttila<br>moro@tuspe.com<br>+358 45 311 1786</p>",
+    "content": "<p><strong>Tuspe Design Oy</strong><br>27170 Eurajoki<br>3129423-2</p><p>moro@tuspe.com<br>+358 45 311 1786</p>",
     "form": {
       "email": "Sähköposti",
       "error": "Jokin menee pieleen, yritä hetken kuluttua uudelleen.",

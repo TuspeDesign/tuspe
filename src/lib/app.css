@@ -84,7 +84,7 @@
 
   main a,
   nav a:not(.nav-active):hover {
-    color: rgb(var(--color-primary));
+    color: rgb(var(--color-primary-rgb));
   }
 
   main li + li {
@@ -140,16 +140,16 @@
 
 @utility nav-active {
   color: var(--color-menu-link-active);
-  background-color: rgb(var(--color-primary));
+  background-color: rgb(var(--color-primary-rgb));
 }
 
 @layer components {
   header li.nav-active .corner {
-    fill: rgb(var(--color-primary));
+    fill: rgb(var(--color-primary-rgb));
   }
 
   .line:after {
-    background-color: rgba(var(--color-primary) / 0.6);
+    background-color: rgba(var(--color-primary-rgb) / 0.6);
     content: '';
     display: inline-block;
     height: 100%;
@@ -163,7 +163,7 @@
 #topButtons a:hover,
 #topButtons button:hover {
   color: var(--color-menu-link-active);
-  background-color: rgb(var(--color-primary));
+  background-color: rgb(var(--color-primary-rgb));
 }
 
 * {
@@ -197,7 +197,8 @@ textarea {
 }
 
 .dark {
-  --color-primary: 107 248 231;
+  --color-primary-rgb: 107 248 231;
+  --color-primary: #6bf8e7;
   --color-menu-link: #fff;
   --color-link: var(--color-primary);
   --color-menu-link-active: var(--black);
@@ -208,12 +209,13 @@ textarea {
   --color-tertiary-500: 99 102 241;
   --color-surface-500: 107 114 128;
   --color-surface-900: 17 24 39;
-  --color-border: rgb(var(--color-primary));
+  --color-border: rgb(var(--color-primary-rgb));
   --color-input: var(--color-text);
 }
 
 .light {
-  --color-primary: 37 132 252;
+  --color-primary-rgb: 37 132 252;
+  --color-primary: #2584fc;
   --color-menu-link: #000;
   --color-link: var(--color-primary);
   --color-menu-link-active: #fff;
@@ -224,7 +226,7 @@ textarea {
   --color-tertiary-500: 99 102 241;
   --color-surface-500: 107 114 128;
   --color-surface-900: 255 255 255;
-  --color-border: rgb(var(--color-primary));
+  --color-border: rgb(var(--color-primary-rgb));
   --color-input: var(--color-text);
 }
 
