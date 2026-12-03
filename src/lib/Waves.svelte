@@ -1,7 +1,7 @@
 <script lang="ts">
-  import ButtonLink from '$lib/ButtonLink.svelte'
-  import HeroImage from '$lib/HeroImage.svelte'
-  import Wave from '$lib/Wave.svelte'
+  import ButtonLink from '#lib/ButtonLink.svelte'
+  import HeroImage from '#lib/HeroImage.svelte'
+  import Wave from '#lib/Wave.svelte'
 
   interface Reference {
     image: string

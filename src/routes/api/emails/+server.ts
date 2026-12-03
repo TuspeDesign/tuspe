@@ -1,16 +1,22 @@
-import {error, json} from '@sveltejs/kit'
-import {PRIVATE_CF_SECRET, PRIVATE_EMAIL_SECRET, PRIVATE_TS} from '$env/static/private'
+import {error} from '@sveltejs/kit'
+import {env} from 'cloudflare:workers'
+import {PRIVATE_CF_SECRET} from '$app/env/private'
 import type {RequestHandler} from './$types'
 
-export const POST: RequestHandler = async ({request, getClientAddress}) => {
-  const body = await request.json()
+const text = (value: unknown, max: number) => (typeof value === 'string' ? value.trim().slice(0, max) : '')
 
-  if (typeof body !== 'object' || body === null) {
+export const POST: RequestHandler = async ({request, getClientAddress}) => {
+  const body = (await request.json().catch(() => null)) as Record<string, unknown> | null
+  if (!body || typeof body !== 'object') {
     error(400, 'Invalid request body')
   }
 
-  const {email, message, name, token} = body as Record<string, unknown>
-  if (!token || !name || !email || !message) {
+  const name = text(body.name, 60)
+  const email = text(body.email, 60)
+  const message = text(body.message, 1000)
+  const token = text(body.token, 2048)
+
+  if (name.length < 2 || message.length < 10 || !token || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     error(400, 'Invalid request body')
   }
 
@@ -20,20 +26,22 @@ export const POST: RequestHandler = async ({request, getClientAddress}) => {
     body: JSON.stringify({secret: PRIVATE_CF_SECRET, response: token, remoteip: getClientAddress()})
   })
 
-  const result: {success: boolean} = await verify.json()
-  if (!result?.success) {
+  const result: {success?: boolean} = await verify.json()
+  if (!result.success) {
     error(403, 'Invalid token')
   }
 
-  const res = await fetch(PRIVATE_TS, {
+  // Service binding, the host is ignored
+  const res = await env.API.fetch('https://api/inquiries', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({name, email, message, secretKey: PRIVATE_EMAIL_SECRET})
+    body: JSON.stringify({name, email, message})
   })
 
   if (!res.ok) {
-    error(502, 'Failed to send message')
+    // TODO: remove debug detail
+    error(502, `Inquiry failed: ${res.status}`)
   }
 
-  return json({success: true})
+  return Response.json({success: true})
 }

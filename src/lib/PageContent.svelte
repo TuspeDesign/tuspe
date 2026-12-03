@@ -1,12 +1,12 @@
 <script lang="ts">
   import {page} from '$app/state'
   import {validateArray} from '@tuspe/components'
-  import {lang, waLink} from '$lib/store'
-  import ButtonLink from '$lib/ButtonLink.svelte'
-  import Contact from '$lib/Contact.svelte'
-  import HeroImage from '$lib/HeroImage.svelte'
-  import Waves from '$lib/Waves.svelte'
-  import type {PageContent} from '$lib/types'
+  import {lang, waLink} from '#lib/store'
+  import ButtonLink from '#lib/ButtonLink.svelte'
+  import Contact from '#lib/Contact.svelte'
+  import HeroImage from '#lib/HeroImage.svelte'
+  import Waves from '#lib/Waves.svelte'
+  import type {PageContent} from '#lib/types'
 
   let {data}: {data: PageContent} = $props()
 

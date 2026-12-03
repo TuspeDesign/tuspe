@@ -1,7 +1,6 @@
 {
   "name": "tuspe",
-  "main": ".svelte-kit/cloudflare/_worker.js",
-  "compatibility_date": "2026-05-31",
+  "compatibility_date": "2026-12-01",
   "compatibility_flags": [
     "nodejs_compat"
   ],
@@ -13,6 +12,13 @@
     {
       "pattern": "tuspe.com",
       "custom_domain": true
+    }
+  ],
+  "services": [
+    {
+      "binding": "API",
+      "service": "sports",
+      "entrypoint": "Internal"
     }
   ],
   "observability": {

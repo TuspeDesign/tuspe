@@ -1,6 +1,6 @@
 <script lang="ts">
   import type {PageData} from './$types'
-  import PageContent from '$lib/PageContent.svelte'
+  import PageContent from '#lib/PageContent.svelte'
 
   let { data }: { data: PageData } = $props()
 </script>

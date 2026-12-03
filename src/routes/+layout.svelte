@@ -2,11 +2,11 @@
   import {page} from '$app/state'
   import {Image} from '@tuspe/components'
   import Icon from '@iconify/svelte'
-  import {lang, waLink} from '$lib/store'
-  import ButtonLink from '$lib/ButtonLink.svelte'
-  import LangButton from '$lib/langButton.svelte'
-  import '$lib/app.css'
-  import type {MenuLinks} from '$lib/types'
+  import {lang, waLink} from '#lib/store'
+  import ButtonLink from '#lib/ButtonLink.svelte'
+  import LangButton from '#lib/langButton.svelte'
+  import '#lib/app.css'
+  import type {MenuLinks} from '#lib/types'
 
   let {children} = $props()
 

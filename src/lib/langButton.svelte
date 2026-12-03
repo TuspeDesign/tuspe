@@ -1,7 +1,7 @@
 <script lang="ts">
-  import {browser} from '$app/environment'
+  import {browser} from '$app/env'
   import {page} from '$app/state'
-  import type {Link, MenuLinks} from '$lib/types'
+  import type {Link, MenuLinks} from '#lib/types'
 
   let {menu, lang}: {menu: MenuLinks; lang: 'fi' | 'en'} = $props()
   let langLink = $state<Link | undefined>(undefined)

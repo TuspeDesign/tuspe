@@ -4,3 +4,5 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - miniflare@5.20260826.0-alpha
   - wrangler@4.127.0
+  - '@sveltejs/vite-plugin-svelte@7.3.3'
+  - prettier@3.10.2

@@ -1,12 +1,12 @@
 <script lang="ts">
   import {Input, preventDefault} from '@tuspe/components'
-  import ButtonLink from '$lib/ButtonLink.svelte'
-  import Wave from '$lib/Wave.svelte'
-  import {PUBLIC_CF_KEY} from '$env/static/public'
+  import ButtonLink from '#lib/ButtonLink.svelte'
+  import Wave from '#lib/Wave.svelte'
+  import {PUBLIC_CF_KEY} from '$app/env/public'
 
   let {data, whatsapp}: {data: any; whatsapp: string} = $props()
 
-  const defaultBody = {email: '', firstName: '', lastName: '', message: ''}
+  const defaultBody = {email: '', name: '', message: ''}
   let body = $state({...defaultBody})
   let submitted = $state(false)
   let error = $state(false)

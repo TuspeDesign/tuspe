@@ -1,5 +1,5 @@
 import {error} from '@sveltejs/kit'
-import type {PageContent} from '$lib/types'
+import type {PageContent} from '#lib/types'
 
 export const load = async ({params}: {params: {page: string}}): Promise<PageContent> => {
   try {

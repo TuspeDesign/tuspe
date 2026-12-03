@@ -6,7 +6,7 @@ import svelte from 'eslint-plugin-svelte'
 import { defineConfig } from 'eslint/config'
 import globals from 'globals'
 import ts from 'typescript-eslint'
-import svelteConfig from './svelte.config.js'
+import { compilerOptions } from './vite.config.ts'
 
 const gitignorePath = path.resolve( import.meta.dirname, '.gitignore' )
 
@@ -30,7 +30,7 @@ export default defineConfig(
         projectService: true,
         extraFileExtensions: ['.svelte'],
         parser: ts.parser,
-        svelteConfig
+        svelteConfig: { compilerOptions }
       }
     }
   },
@@ -39,7 +39,7 @@ export default defineConfig(
   },
   {
     rules: {
-      '@typescript-eslint/no-explicit-any': 'warning'
+      '@typescript-eslint/no-explicit-any': 'warn'
     }
   }
 )

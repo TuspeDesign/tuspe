@@ -1,3 +1,7 @@
-{
-  "tdm-reservation": 0
-}
+[
+  {
+    "location": "/*",
+    "tdm-reservation": 0,
+    "tdm-policy": "https://tuspe.com/.well-known/tdm-policy.json"
+  }
+]
