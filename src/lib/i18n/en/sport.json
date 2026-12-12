@@ -7,6 +7,13 @@
   "language": "en",
   "image": "tuspe-sport",
   "imageHeight": 628,
+  "buttons": [
+    {
+      "icon": "outline-sports-hockey",
+      "link": "https://tuspesports.com/en",
+      "title": "Tuspe Sports »"
+    }
+  ],
   "waves": {
     "buttonText": "Let's hit the field together",
     "content": "<p>In collaboration with football and ice hockey clubs, we have developed a versatile sports site that is easy for administrators to use and enjoyable for site visitors. Our goal is to provide the best possible experience for fans, taking into account the needs and sales channels of sports clubs while also making it easier for club administrators to update content.</p>",

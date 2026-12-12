@@ -7,6 +7,13 @@
   "language": "fi",
   "image": "tuspe-sport",
   "imageHeight": 628,
+  "buttons": [
+    {
+      "icon": "outline-sports-hockey",
+      "link": "https://tuspesports.com/",
+      "title": "Tuspe Sports »"
+    }
+  ],
   "waves": {
     "buttonText": "Lähdetään yhdessä kentälle",
     "content": "<p>Olemme kehittäneet yhteistyössä jalkapallo- ja jääkiekkoseurojen kanssa monipuolisen urheilusaittimme, joka on helppokäyttöinen ylläpitäjille ja kotisivulla vierailevalle. Tarkoituksena on tarjota paras mahdollinen kokemus faneilta faneille huomioiden urheiluseurojen tarpeet ja myyntikanavat sekä tarjota samalla seuran päivittäjille helpomman tavan sisällön päivittämiseen.</p>",

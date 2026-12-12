@@ -1,6 +1,6 @@
 {
   "extends": "$app/tsconfig",
-  "include": ["src", "test", "*"],
+  "include": ["src", "test", "*", ".cloudflare/types/index.d.ts"],
   "exclude": ["src/service-worker"],
   "compilerOptions": {
     "allowJs": true,
